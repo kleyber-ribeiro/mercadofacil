@@ -1,0 +1,170 @@
+/*
+======================================================
+MercadoFácil
+======================================================
+*/
+html,
+body{
+    height:100%;
+    margin:0;
+}
+
+body.app-layout{
+    display:flex;
+    flex-direction:column;
+    min-height:100vh;
+    overflow-x:hidden;
+    overflow-y:hidden;
+}
+
+body.app-layout .navbar{
+    flex-shrink:0;
+}
+
+body.app-layout .app-main{
+    flex:1 1 0%;
+    min-height:0;
+    overflow:hidden;
+    display:flex;
+    flex-direction:column;
+}
+
+body.app-layout .app-container{
+    flex:1 1 0%;
+    min-height:0;
+    overflow:hidden;
+    display:flex;
+    flex-direction:column;
+    padding-top:1.5rem;
+    padding-bottom:0.5rem;
+}
+
+body.app-layout .app-row{
+    flex:1 1 0%;
+    min-height:0;
+    overflow:hidden;
+    margin-left:0;
+    margin-right:0;
+}
+
+body.app-layout .app-sidebar,
+body.app-layout .app-content{
+    overflow-x:hidden;
+    overflow-y:auto;
+    min-height:0;
+}
+
+@media (min-width:768px){
+    body.app-layout .app-container{
+        display:grid;
+        grid-template-rows:minmax(0,1fr);
+    }
+
+    body.app-layout .app-row{
+        display:grid;
+        grid-template-columns:220px minmax(0,1fr);
+        gap:1rem;
+        align-items:stretch;
+    }
+
+    body.app-layout .app-row > .app-sidebar,
+    body.app-layout .app-row > .app-content{
+        width:100% !important;
+        max-width:100% !important;
+        flex:none;
+        height:100%;
+        max-height:100%;
+    }
+
+    body.app-layout .app-sidebar{
+        overflow-y:auto;
+    }
+}
+
+/* Navbar */
+
+.navbar{
+
+    background:#198754 !important;
+
+}
+
+/* Logo */
+
+.navbar-brand{
+
+    font-size:26px;
+
+    font-weight:bold;
+
+}
+
+/* Cards */
+
+.card{
+
+    border:none;
+
+    border-radius:15px;
+
+    box-shadow:0 5px 15px rgba(0,0,0,.08);
+
+}
+
+/* Botões */
+
+.btn-success{
+
+    background:#198754;
+
+}
+
+.btn-success:hover{
+
+    background:#146c43;
+
+}
+
+/* Rodapé */
+
+footer,
+.app-footer{
+
+    background:#198754;
+
+    color:#FFF;
+
+    width:100%;
+
+    flex-shrink:0;
+
+    margin-top:0;
+
+    padding:12px 0;
+
+}
+
+
+/* Dashboard */
+
+.card-dashboard{
+
+    transition:.25s;
+
+}
+
+.card-dashboard:hover{
+
+    transform:translateY(-4px);
+
+}
+
+/* Login */
+
+.login-box{
+
+    max-width:450px;
+
+    margin:auto;
+
+}
