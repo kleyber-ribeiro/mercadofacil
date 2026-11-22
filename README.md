@@ -64,6 +64,7 @@ http://localhost:8000
 
 ```
 MercadoFacil/
+├── database/        # Migrations SQL e material didático
 ├── assets/          # CSS e JavaScript
 ├── auth/            # Login e logout
 ├── categorias/      # CRUD de categorias
